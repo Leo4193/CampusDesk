@@ -133,16 +133,16 @@ python tools/check_pages_js.py <node路径>     # 检查页面内联 JS 语法�
 
 ## 环境变量
 
-| 变量 | 说明 |
-|---|---|
-| `APP_KEY` | 64 位 hex。凭证号置换、Cookie 签名、邮箱 HMAC/加密的根密钥。更换后已发凭证号将全部失效 |
-| `DATA_DIR` | 数据目录，含 `app.db`、`pdf/`、`dev_mail.log` |
-| `BASE_IMAGE` / `APP_FONT` | 请假单底图、中文字体路径 |
-| `PORT` | 应用监听端口，默认 8080（仅 127.0.0.1） |
-| `PUBLIC_BASE_URL` | 邮件里链接用的对外地址 |
-| `MAIL_MODE` | `dev` / `smtp` / `ses` |
-| `SMTP_*`、`SES_*`、`TENCENT_SECRET_*` | 邮件服务配置 |
-| `ADMIN_INITIAL_PASSWORD` | 新账号初始口令（默认 `ChangeMe2026!`，首次登录强制修改） |
+| 变量                                  | 说明                                                    |
+| ----------------------------------- | ----------------------------------------------------- |
+| `APP_KEY`                           | 64 位 hex。凭证号置换、Cookie 签名、邮箱 HMAC/加密的根密钥。更换后已发凭证号将全部失效 |
+| `DATA_DIR`                          | 数据目录，含 `app.db`、`pdf/`、`dev_mail.log`                 |
+| `BASE_IMAGE` / `APP_FONT`           | 请假单底图、中文字体路径                                          |
+| `PORT`                              | 应用监听端口，默认 8080（仅 127.0.0.1）                           |
+| `PUBLIC_BASE_URL`                   | 邮件里链接用的对外地址                                           |
+| `MAIL_MODE`                         | `dev` / `smtp` / `ses`                                |
+| `SMTP_*`、`SES_*`、`TENCENT_SECRET_*` | 邮件服务配置                                                |
+| `ADMIN_INITIAL_PASSWORD`            | 新账号初始口令（默认 `ChangeMe2026!`，首次登录强制修改）                  |
 
 ## 已知取舍
 
@@ -155,4 +155,3 @@ python tools/check_pages_js.py <node路径>     # 检查页面内联 JS 语法�
 ## License
 
 MIT，见 [LICENSE](LICENSE)。
-# CampusDesk
